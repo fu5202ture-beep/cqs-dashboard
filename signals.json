@@ -1,6 +1,6 @@
 {
  "schema": "cqs-signals-v2",
- "generated_at_utc": "2026-12-01T20:50:29Z",
+ "generated_at_utc": "2026-12-01T21:45:49Z",
  "source_run": "sentinel_jobs.py fast",
  "stale_after_minutes": 90,
  "rule_versions": {
@@ -32,7 +32,7 @@
  "market": {
   "status": "OK",
   "as_of_utc": "2026-11-28T07:11:03Z",
-  "age_minutes": 5139.4,
+  "age_minutes": 5194.8,
   "btc_tier": "ROTATION_SELECTIVE",
   "btc_tier_source": "mf_ledger.mf_runs (latest hourly MF run; vcpd-2.0 mtf.tier on closed BTC 1D+4H)",
   "btc_tier_vcpd": "ROTATION_SELECTIVE",
@@ -56,53 +56,35 @@
    "error": null
   },
   "macro_liquidity": {
-   "status": "OK",
+   "status": "PARTIAL",
    "rule_version": "CQS-MACRO-0.1",
-   "as_of_utc": "2026-12-01T20:13:03Z",
-   "age_min": 37.4,
+   "as_of_utc": "2026-12-01T21:15:47Z",
+   "age_min": 30.0,
    "source": "DefiLlama public API",
    "display_only": true,
    "gates": "none (display only)",
    "stablecoins": {
-    "mcap_usd": 282401393790,
-    "chg_7d_pct": -0.582,
-    "chg_30d_pct": -4.825,
+    "mcap_usd": 282393787354,
+    "chg_7d_pct": -0.575,
+    "chg_30d_pct": -4.818,
     "n_assets": 419,
     "method": "Σ circulating[pegType] × price (peggedUSD w/o price = 1.0); 7d/30d from circulatingPrevWeek/PrevMonth at today's prices (missing = 0, i.e. new supply)"
    },
    "chains": {
-    "Ethereum": {
-     "tvl_usd": 36755377679,
-     "chg_7d_pct": 1.337
-    },
-    "Solana": {
-     "tvl_usd": 4727554043,
-     "chg_7d_pct": 2.004
-    },
-    "BSC": {
-     "tvl_usd": 4230214446,
-     "chg_7d_pct": -2.034
-    },
-    "Base": {
-     "tvl_usd": 4670648737,
-     "chg_7d_pct": -8.284
-    },
-    "Arbitrum": {
-     "tvl_usd": 1209124818,
-     "chg_7d_pct": -3.206
-    },
-    "Sui": {
-     "tvl_usd": 412733680,
-     "chg_7d_pct": 18.379
-    }
+    "Ethereum": null,
+    "Solana": null,
+    "BSC": null,
+    "Base": null,
+    "Arbitrum": null,
+    "Sui": null
    },
-   "runtime_s": 0.59
+   "runtime_s": 5.01
   }
  },
  "top7": {
   "status": "OK",
   "as_of_utc": "2026-12-01T20:11:39Z",
-  "age_minutes": 38.8,
+  "age_minutes": 94.2,
   "bar_close_sast": "2026-12-01 22:00",
   "scope": "FULL_UNIVERSE",
   "source": "out/shadow/latest_shadow.json top7_universe (rank/score/conviction) + ledger.sqlite (core state) + out/snapshot.json (RS)",
@@ -176,7 +158,7 @@
     "micro": {
      "basis_pct": 0.0,
      "funding_rate_pct": 0.005,
-     "oi_change_pct": -0.365,
+     "oi_change_pct": -0.682,
      "close_ratio": 0.631,
      "vol_ratio": 1.385,
      "label": "NEUTRAL",
@@ -184,7 +166,7 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7"
@@ -192,7 +174,7 @@
     },
     "dex": {
      "buy_ratio_h6": 0.0,
-     "buy_ratio_h24": 0.857,
+     "buy_ratio_h24": 0.85,
      "liquidity_usd": 16577.0,
      "chain": "ethereum",
      "pair_url": "https://dexscreener.com/ethereum/0xbc2507bdd4f95361217220d1789325676bc342af2642d17180c9a660b5eb7a88",
@@ -201,12 +183,12 @@
      "trigger": false,
      "wash_suspect": false,
      "txns_h6": 1,
-     "txns_h24": 21,
-     "volume_h24_usd": 3912.0,
-     "avg_trade_usd_h24": 186.3,
+     "txns_h24": 20,
+     "volume_h24_usd": 3817.0,
+     "avg_trade_usd_h24": 190.86,
      "dex": "uniswap",
      "base_address": "0x87acFA3fD7A6e0d48677D070644D76905C2bDC00",
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -276,9 +258,9 @@
     "n_obs_live": 42,
     "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.2352,
-     "funding_rate_pct": 0.00228,
-     "oi_change_pct": -0.347,
+     "basis_pct": 0.1555,
+     "funding_rate_pct": 0.005,
+     "oi_change_pct": -0.581,
      "close_ratio": 0.136,
      "vol_ratio": 0.542,
      "label": "NEUTRAL",
@@ -286,7 +268,7 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7",
@@ -294,22 +276,22 @@
      ]
     },
     "dex": {
-     "buy_ratio_h6": 0.833,
-     "buy_ratio_h24": 0.864,
-     "liquidity_usd": 34138.0,
+     "buy_ratio_h6": 0.857,
+     "buy_ratio_h24": 0.867,
+     "liquidity_usd": 34139.0,
      "chain": "ethereum",
      "pair_url": "https://dexscreener.com/ethereum/0xf9e21161a1c19033892c87184aefa81d12b3891cfd948b8198acdb9b83ac5d95",
      "match_quality": "ADDRESS",
      "status": "OK",
      "trigger": false,
      "wash_suspect": false,
-     "txns_h6": 6,
-     "txns_h24": 44,
-     "volume_h24_usd": 3281.0,
-     "avg_trade_usd_h24": 74.58,
+     "txns_h6": 7,
+     "txns_h24": 45,
+     "volume_h24_usd": 3283.0,
+     "avg_trade_usd_h24": 72.96,
      "dex": "uniswap",
      "base_address": "0x56A3BA04E95d34268A19b2a4474DC979baBDaf76",
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -373,9 +355,9 @@
     "n_obs_live": 43,
     "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.102,
-     "funding_rate_pct": -0.00683,
-     "oi_change_pct": 0.122,
+     "basis_pct": 0.1549,
+     "funding_rate_pct": -0.00054,
+     "oi_change_pct": 0.167,
      "close_ratio": 0.552,
      "vol_ratio": 0.197,
      "label": "NEUTRAL",
@@ -383,29 +365,29 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7"
      ]
     },
     "dex": {
-     "buy_ratio_h6": 0.714,
-     "buy_ratio_h24": 0.544,
-     "liquidity_usd": 71680.0,
+     "buy_ratio_h6": 0.944,
+     "buy_ratio_h24": 0.588,
+     "liquidity_usd": 71926.0,
      "chain": "bsc",
      "pair_url": "https://dexscreener.com/bsc/0x85533288f67ec74878444c273c00254eea74c2c3",
      "match_quality": "ADDRESS",
      "status": "OK",
      "trigger": false,
      "wash_suspect": false,
-     "txns_h6": 7,
-     "txns_h24": 103,
-     "volume_h24_usd": 10080.0,
-     "avg_trade_usd_h24": 97.87,
+     "txns_h6": 18,
+     "txns_h24": 114,
+     "volume_h24_usd": 9395.0,
+     "avg_trade_usd_h24": 82.41,
      "dex": "uniswap",
      "base_address": "0xFe930c2d63AeD9b82fC4DBC801920dD2c1a3224F",
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -469,9 +451,9 @@
     "n_obs_live": 24,
     "cold_start_coin": true,
     "micro": {
-     "basis_pct": 0.0915,
+     "basis_pct": 0.1073,
      "funding_rate_pct": 0.005,
-     "oi_change_pct": -0.02,
+     "oi_change_pct": 0.172,
      "close_ratio": 0.381,
      "vol_ratio": 0.249,
      "label": "NEUTRAL",
@@ -479,7 +461,7 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7"
@@ -501,7 +483,7 @@
      "avg_trade_usd_h24": null,
      "dex": null,
      "base_address": null,
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -583,9 +565,9 @@
     "n_obs_live": 27,
     "cold_start_coin": true,
     "micro": {
-     "basis_pct": 0.4146,
-     "funding_rate_pct": 0.00203,
-     "oi_change_pct": -2.365,
+     "basis_pct": -0.03,
+     "funding_rate_pct": 0.005,
+     "oi_change_pct": -3.487,
      "close_ratio": 0.222,
      "vol_ratio": 2.21,
      "label": "NEUTRAL",
@@ -593,7 +575,7 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7"
@@ -615,7 +597,7 @@
      "avg_trade_usd_h24": null,
      "dex": null,
      "base_address": null,
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -688,9 +670,9 @@
     "n_obs_live": 40,
     "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.0448,
+     "basis_pct": -0.0223,
      "funding_rate_pct": 0.005,
-     "oi_change_pct": 0.065,
+     "oi_change_pct": 0.079,
      "close_ratio": 0.6,
      "vol_ratio": 0.056,
      "label": "NEUTRAL",
@@ -698,7 +680,7 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7"
@@ -720,7 +702,7 @@
      "avg_trade_usd_h24": null,
      "dex": null,
      "base_address": null,
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -792,9 +774,9 @@
     "n_obs_live": 43,
     "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.1627,
-     "funding_rate_pct": 0.00433,
-     "oi_change_pct": -0.069,
+     "basis_pct": 0.0822,
+     "funding_rate_pct": 0.00315,
+     "oi_change_pct": 0.357,
      "close_ratio": 0.594,
      "vol_ratio": 2.532,
      "label": "NEUTRAL",
@@ -802,29 +784,29 @@
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-01T20:50:24Z",
+     "as_of": "2026-12-01T21:45:46Z",
      "why": [],
      "src": [
       "TOP7"
      ]
     },
     "dex": {
-     "buy_ratio_h6": 0.436,
-     "buy_ratio_h24": 0.445,
-     "liquidity_usd": 1683081.0,
+     "buy_ratio_h6": 0.419,
+     "buy_ratio_h24": 0.448,
+     "liquidity_usd": 1666824.0,
      "chain": "solana",
      "pair_url": "https://dexscreener.com/solana/c8gr6auuq9hedsyjzoepncdjpojpzwqg5mtqbeounnwg",
      "match_quality": "ADDRESS",
      "status": "OK",
      "trigger": false,
      "wash_suspect": false,
-     "txns_h6": 514,
-     "txns_h24": 2713,
-     "volume_h24_usd": 1320773.0,
-     "avg_trade_usd_h24": 486.83,
+     "txns_h6": 570,
+     "txns_h24": 2809,
+     "volume_h24_usd": 1328280.0,
+     "avg_trade_usd_h24": 472.87,
      "dex": "meteora",
      "base_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-     "as_of": "2026-12-01T20:50:26Z",
+     "as_of": "2026-12-01T21:45:48Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -848,7 +830,7 @@
  "top7_legacy": {
   "status": "OK",
   "as_of_utc": "2026-12-01T20:11:11Z",
-  "age_minutes": 39.3,
+  "age_minutes": 94.6,
   "bar_close_sast": "2026-12-01 22:00",
   "source": "out/vcpd/latest2.json (rank/order) + out/shadow/latest_shadow.json (conviction/families/N_eff) + ledger.sqlite (core state) + out/snapshot.json (RS)",
   "items": [
@@ -1242,7 +1224,7 @@
  "mf": {
   "status": "OK",
   "as_of_utc": "2026-11-28T07:11:03Z",
-  "age_minutes": 5139.4,
+  "age_minutes": 5194.8,
   "rule_version": "CQS-MF-0.2",
   "tier": "ROTATION_SELECTIVE",
   "old_gate_shadow": "ON(HARD)",
@@ -1452,7 +1434,7 @@
  "hm": {
   "status": "OK",
   "as_of_utc": "2026-12-01T20:13:22Z",
-  "age_minutes": 37.1,
+  "age_minutes": 92.4,
   "rule_version": "CQS-HM-0.1",
   "bar_close_sast": "12-01 22:00",
   "tier": "ROTATION_SELECTIVE",
@@ -1646,7 +1628,7 @@
  "vetoes": {
   "status": "OK",
   "as_of_utc": "2026-11-30T06:08:30Z",
-  "age_minutes": 2322.0,
+  "age_minutes": 2377.3,
   "items": [
    {
     "symbol": "onchain:base:0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
@@ -1720,7 +1702,7 @@
  "universe": {
   "status": "OK",
   "as_of_utc": "2026-12-01T00:10:48Z",
-  "age_minutes": 1239.7,
+  "age_minutes": 1295.0,
   "schema": "cqs-universe-v1",
   "rule_version": "CQS-UNI-1.1",
   "config_hash": "dd9b36285f3c",
@@ -2025,16 +2007,16 @@
  "buy_signals": [],
  "smw": {
   "status": "OK",
-  "as_of_utc": "2026-12-01T20:40:41Z",
-  "age_minutes": 9.8,
+  "as_of_utc": "2026-12-01T21:40:06Z",
+  "age_minutes": 5.7,
   "n": 0,
   "weight_state": "SHADOW",
   "rule_version": "SMW-0.2"
  },
  "micro_meta": {
   "rule_version": "CQS-MICRO-0.1",
-  "generated_utc": "2026-12-01T20:50:26Z",
-  "runtime_s": 1.75,
+  "generated_utc": "2026-12-01T21:45:48Z",
+  "runtime_s": 1.84,
   "n": 8,
   "status": "OK",
   "units": "percent (funding 0.005 == raw 0.00005)"
@@ -2166,8 +2148,8 @@
   "factor_id": "S_DEX_BUY_PRESSURE",
   "factor_state": "SHADOW",
   "weight": 0,
-  "generated_utc": "2026-12-01T20:50:26Z",
-  "runtime_s": 0.37,
+  "generated_utc": "2026-12-01T21:45:48Z",
+  "runtime_s": 0.18,
   "n": 8,
   "status": "OK",
   "trigger_rule": {
