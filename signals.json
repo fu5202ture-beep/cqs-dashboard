@@ -1,6 +1,6 @@
 {
  "schema": "cqs-signals-v2",
- "generated_at_utc": "2026-12-04T03:47:52Z",
+ "generated_at_utc": "2026-12-04T04:19:22Z",
  "source_run": "sentinel_jobs.py fast",
  "stale_after_minutes": 90,
  "rule_versions": {
@@ -17,7 +17,7 @@
  "exchange_access": "NONE",
  "mode": "PAPER",
  "min_order_usdt": 15,
- "ref_equity_usdt": 118.58,
+ "ref_equity_usdt": 120.83,
  "size_cap_pct_base": {
   "ESTABLISHED": 20,
   "NEW_MEME": 10,
@@ -25,18 +25,18 @@
  },
  "size_cap_pct_effective": {
   "ESTABLISHED": 20,
-  "NEW_MEME": 12.6,
-  "EARLY_WATCH": 12.6
+  "NEW_MEME": 12.4,
+  "EARLY_WATCH": 12.4
  },
  "size_cap_rule": "size_cap_pct = max(base cap, min_order_usdt / ref_equity_usdt x 100), 1 decimal (base: ESTABLISHED 20 / NEW_MEME 10 / EARLY_WATCH 5); ref_equity_usdt = HM paper equity (out/hm/latest_hm.json, deposit-aware)",
  "market": {
   "status": "OK",
   "as_of_utc": "2026-11-28T07:11:03Z",
-  "age_minutes": 8436.8,
+  "age_minutes": 8468.3,
   "btc_tier": "ROTATION_SELECTIVE",
   "btc_tier_source": "mf_ledger.mf_runs (latest hourly MF run; vcpd-2.0 mtf.tier on closed BTC 1D+4H)",
   "btc_tier_vcpd": "CRASH_DEFENSIVE",
-  "btc_tier_vcpd_bar_close_sast": "2026-12-04 02:00",
+  "btc_tier_vcpd_bar_close_sast": "2026-12-04 06:00",
   "last_closed_4h_candle_close_utc": "2026-11-28T04:00:00Z",
   "btc_close_4h": 60030.8,
   "btc_ema20_1d": 64927.14,
@@ -58,158 +58,61 @@
   "macro_liquidity": {
    "status": "OK",
    "rule_version": "CQS-MACRO-0.1",
-   "as_of_utc": "2026-12-04T03:12:36Z",
-   "age_min": 35.3,
+   "as_of_utc": "2026-12-04T04:12:57Z",
+   "age_min": 6.4,
    "source": "DefiLlama public API",
    "display_only": true,
    "gates": "none (display only)",
    "stablecoins": {
-    "mcap_usd": 280706268957,
-    "chg_7d_pct": -0.595,
-    "chg_30d_pct": -4.474,
+    "mcap_usd": 280650094137,
+    "chg_7d_pct": -0.623,
+    "chg_30d_pct": -4.501,
     "n_assets": 425,
     "method": "Σ circulating[pegType] × price (peggedUSD w/o price = 1.0); 7d/30d from circulatingPrevWeek/PrevMonth at today's prices (missing = 0, i.e. new supply)"
    },
    "chains": {
     "Ethereum": {
-     "tvl_usd": 35100061089,
-     "chg_7d_pct": -4.027
+     "tvl_usd": 34766919435,
+     "chg_7d_pct": -4.938
     },
     "Solana": {
-     "tvl_usd": 4488523559,
-     "chg_7d_pct": -3.011
+     "tvl_usd": 4472517985,
+     "chg_7d_pct": -3.357
     },
     "BSC": {
-     "tvl_usd": 3961400178,
-     "chg_7d_pct": -8.063
+     "tvl_usd": 3937199616,
+     "chg_7d_pct": -8.624
     },
     "Base": {
-     "tvl_usd": 4243809989,
-     "chg_7d_pct": -8.718
+     "tvl_usd": 4169360816,
+     "chg_7d_pct": -10.32
     },
     "Arbitrum": {
-     "tvl_usd": 1134477409,
-     "chg_7d_pct": -6.846
+     "tvl_usd": 1125230511,
+     "chg_7d_pct": -7.605
     },
     "Sui": {
-     "tvl_usd": 358736825,
-     "chg_7d_pct": -6.848
+     "tvl_usd": 357068680,
+     "chg_7d_pct": -7.281
     }
    },
-   "runtime_s": 0.12
+   "runtime_s": 0.11
   }
  },
  "top7": {
   "status": "OK",
-  "as_of_utc": "2026-12-04T00:04:00Z",
-  "age_minutes": 223.9,
-  "bar_close_sast": "2026-12-04 02:00",
+  "as_of_utc": "2026-12-04T04:11:27Z",
+  "age_minutes": 7.9,
+  "bar_close_sast": "2026-12-04 06:00",
   "scope": "FULL_UNIVERSE",
   "source": "out/shadow/latest_shadow.json top7_universe (rank/score/conviction) + ledger.sqlite (core state) + out/snapshot.json (RS)",
   "items": [
    {
     "rank": 1,
-    "symbol": "YB-USDT",
-    "base": "YB",
-    "conviction": 85.8,
-    "conviction_rank": 1,
-    "observation_score": 1.0,
-    "shadow_active_score": 100.0,
-    "in_observation_book": true,
-    "best_playbook": "B",
-    "core_score": 62.3,
-    "core_score_as_of_utc": "2026-11-30T06:08:30Z",
-    "signal_state": "WATCH",
-    "signal_state_label": "优先研究",
-    "signal_state_as_of_utc": "2026-11-30T06:08:30Z",
-    "signal_state_note": null,
-    "rs_btc_7d": 0.24171,
-    "vcpd_d1RS_5d": null,
-    "vcpd_d2RS_z": null,
-    "rs_leader": null,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "n_fam": 2,
-    "warn_families": [
-     "FAMILY_OSCILLATOR_REVERSION"
-    ],
-    "super_resonance": false,
-    "active_hits": [
-     "A_V2_D2P_POS",
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
-     "A_V2_D2P_POS": 209,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 0,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": true,
-    "universe_tier": "EARLY_WATCH",
-    "security_status": "UNVERIFIED",
-    "listing_age_days": 414.6,
-    "vol24h_usdt": 1687281.0,
-    "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6,
-    "universe_score": 100.0,
-    "in_legacy_top7": false,
-    "close_4h": 0.06899,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
-    "fresh_trigger": [],
-    "meme_confirm": null,
-    "n_obs_live": 15,
-    "cold_start_coin": true,
-    "micro": {
-     "basis_pct": 0.2387,
-     "funding_rate_pct": -0.03408,
-     "oi_change_pct": -3.256,
-     "close_ratio": 0.809,
-     "vol_ratio": 0.246,
-     "label": "NEUTRAL",
-     "label_zh": "📊微观中性",
-     "bonus": 0.0,
-     "micro_trim": false,
-     "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
-     "why": [],
-     "src": [
-      "HM_POSITION",
-      "TOP7"
-     ]
-    },
-    "dex": {
-     "buy_ratio_h6": 0.857,
-     "buy_ratio_h24": 0.547,
-     "liquidity_usd": 451483.0,
-     "chain": "ethereum",
-     "pair_url": "https://dexscreener.com/ethereum/0xec977f46467a3021785cff88894886e617abd65b",
-     "match_quality": "SYMBOL_SEARCH",
-     "status": "OK",
-     "trigger": true,
-     "wash_suspect": false,
-     "txns_h6": 21,
-     "txns_h24": 139,
-     "volume_h24_usd": 95801.0,
-     "avg_trade_usd_h24": 689.22,
-     "dex": "curve",
-     "base_address": "0x01791F726B4103694969820be083196cC7c045fF",
-     "as_of": "2026-12-04T03:47:49Z",
-     "factor_id": "S_DEX_BUY_PRESSURE",
-     "factor_state": "SHADOW"
-    }
-   },
-   {
-    "rank": 2,
     "symbol": "SPACE-USDT",
     "base": "SPACE",
     "conviction": 85.8,
-    "conviction_rank": 2,
+    "conviction_rank": 1,
     "observation_score": 1.0,
     "shadow_active_score": 100.0,
     "in_observation_book": true,
@@ -230,8 +133,7 @@
     ],
     "n_fam": 2,
     "warn_families": [
-     "FAMILY_OSCILLATOR_REVERSION",
-     "FAMILY_TREND_MOMENTUM"
+     "FAMILY_OSCILLATOR_REVERSION"
     ],
     "super_resonance": false,
     "active_hits": [
@@ -257,24 +159,24 @@
     "size_cap_pct": 20,
     "universe_score": 100.0,
     "in_legacy_top7": false,
-    "close_4h": 0.006113,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
+    "close_4h": 0.006062,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
     "fresh_trigger": [],
     "meme_confirm": null,
-    "n_obs_live": 22,
+    "n_obs_live": 23,
     "cold_start_coin": true,
     "micro": {
-     "basis_pct": -0.1157,
+     "basis_pct": -0.0497,
      "funding_rate_pct": 0.005,
-     "oi_change_pct": 1.023,
-     "close_ratio": 0.542,
-     "vol_ratio": 0.251,
+     "oi_change_pct": -0.027,
+     "close_ratio": 0.506,
+     "vol_ratio": 0.245,
      "label": "NEUTRAL",
      "label_zh": "📊微观中性",
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
+     "as_of": "2026-12-04T04:13:27Z",
      "why": [],
      "src": [
       "TOP7"
@@ -296,17 +198,17 @@
      "avg_trade_usd_h24": 82.53,
      "dex": "uniswap",
      "base_address": "0x87acFA3fD7A6e0d48677D070644D76905C2bDC00",
-     "as_of": "2026-12-04T03:47:49Z",
+     "as_of": "2026-12-04T04:12:57Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
    },
    {
-    "rank": 3,
+    "rank": 2,
     "symbol": "NIGHT-USDT",
     "base": "NIGHT",
     "conviction": 85.8,
-    "conviction_rank": 3,
+    "conviction_rank": 2,
     "observation_score": 1.0,
     "shadow_active_score": 100.0,
     "in_observation_book": true,
@@ -330,12 +232,14 @@
     "super_resonance": false,
     "active_hits": [
      "A_V1_POCKET_PIVOT",
+     "A_V2_D2V_POS",
      "A_CORE_Q4H_IGNITION",
      "A_CORE_VV_4H_POS",
      "A_CORE_RS_BTC_POS"
     ],
     "n_eff": {
      "A_V1_POCKET_PIVOT": 159,
+     "A_V2_D2V_POS": 212,
      "A_CORE_Q4H_IGNITION": 194,
      "A_CORE_VV_4H_POS": 212,
      "A_CORE_RS_BTC_POS": 213
@@ -355,56 +259,56 @@
     "size_cap_pct": 20,
     "universe_score": 100.0,
     "in_legacy_top7": false,
-    "close_4h": 0.051236,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
+    "close_4h": 0.049442,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
     "fresh_trigger": [],
     "meme_confirm": null,
-    "n_obs_live": 45,
+    "n_obs_live": 46,
     "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.1271,
-     "funding_rate_pct": 0.00116,
-     "oi_change_pct": 1.357,
-     "close_ratio": 0.627,
-     "vol_ratio": 1.159,
+     "basis_pct": 0.0933,
+     "funding_rate_pct": 0.00131,
+     "oi_change_pct": -0.016,
+     "close_ratio": 0.002,
+     "vol_ratio": 0.651,
      "label": "NEUTRAL",
      "label_zh": "📊微观中性",
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
+     "as_of": "2026-12-04T04:13:27Z",
      "why": [],
      "src": [
       "TOP7"
      ]
     },
     "dex": {
-     "buy_ratio_h6": 0.167,
-     "buy_ratio_h24": 0.582,
-     "liquidity_usd": 81115.0,
+     "buy_ratio_h6": 0.05,
+     "buy_ratio_h24": 0.534,
+     "liquidity_usd": 80950.0,
      "chain": "bsc",
      "pair_url": "https://dexscreener.com/bsc/0x85533288f67ec74878444c273c00254eea74c2c3",
      "match_quality": "ADDRESS",
      "status": "OK",
      "trigger": false,
      "wash_suspect": false,
-     "txns_h6": 102,
-     "txns_h24": 567,
-     "volume_h24_usd": 69842.0,
-     "avg_trade_usd_h24": 123.18,
+     "txns_h6": 100,
+     "txns_h24": 530,
+     "volume_h24_usd": 68352.0,
+     "avg_trade_usd_h24": 128.97,
      "dex": "uniswap",
      "base_address": "0xFe930c2d63AeD9b82fC4DBC801920dD2c1a3224F",
-     "as_of": "2026-12-04T03:47:49Z",
+     "as_of": "2026-12-04T04:12:57Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
    },
    {
-    "rank": 4,
+    "rank": 3,
     "symbol": "SENT-USDT",
     "base": "SENT",
     "conviction": 85.8,
-    "conviction_rank": 4,
+    "conviction_rank": 3,
     "observation_score": 1.0,
     "shadow_active_score": 100.0,
     "in_observation_book": true,
@@ -429,11 +333,9 @@
     ],
     "super_resonance": false,
     "active_hits": [
-     "A_V2_D2V_POS",
      "A_CORE_RS_BTC_POS"
     ],
     "n_eff": {
-     "A_V2_D2V_POS": 212,
      "A_CORE_RS_BTC_POS": 213
     },
     "cold_start": false,
@@ -451,43 +353,257 @@
     "size_cap_pct": 20,
     "universe_score": 100.0,
     "in_legacy_top7": false,
-    "close_4h": 0.02503,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
+    "close_4h": 0.02397,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
     "fresh_trigger": [],
     "meme_confirm": null,
-    "n_obs_live": 44,
+    "n_obs_live": 45,
     "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.2492,
+     "basis_pct": 0.2077,
      "funding_rate_pct": 0.005,
-     "oi_change_pct": -0.431,
-     "close_ratio": 0.658,
-     "vol_ratio": 0.707,
-     "label": "SHORT_SQUEEZE_SUPER_BUY",
-     "label_zh": "🚀现货逼空轧空",
-     "bonus": 4.0,
+     "oi_change_pct": -0.064,
+     "close_ratio": 0.051,
+     "vol_ratio": 0.327,
+     "label": "NEUTRAL",
+     "label_zh": "📊微观中性",
+     "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
-     "why": [
-      "SQUEEZE_STATE",
-      "FUNDING_LOW",
-      "BASIS_OK",
-      "CLOSE_RATIO_HIGH"
-     ],
+     "as_of": "2026-12-04T04:13:27Z",
+     "why": [],
      "src": [
       "TOP7",
       "MF_PENDING"
      ]
     },
     "dex": {
+     "buy_ratio_h6": 0.333,
+     "buy_ratio_h24": 0.3,
+     "liquidity_usd": 33819.0,
+     "chain": "ethereum",
+     "pair_url": "https://dexscreener.com/ethereum/0xf9e21161a1c19033892c87184aefa81d12b3891cfd948b8198acdb9b83ac5d95",
+     "match_quality": "ADDRESS",
+     "status": "OK",
+     "trigger": false,
+     "wash_suspect": false,
+     "txns_h6": 3,
+     "txns_h24": 20,
+     "volume_h24_usd": 3435.0,
+     "avg_trade_usd_h24": 171.74,
+     "dex": "uniswap",
+     "base_address": "0x56A3BA04E95d34268A19b2a4474DC979baBDaf76",
+     "as_of": "2026-12-04T04:12:57Z",
+     "factor_id": "S_DEX_BUY_PRESSURE",
+     "factor_state": "SHADOW"
+    }
+   },
+   {
+    "rank": 4,
+    "symbol": "YB-USDT",
+    "base": "YB",
+    "conviction": 64.5,
+    "conviction_rank": 4,
+    "observation_score": 0.75,
+    "shadow_active_score": 75.0,
+    "in_observation_book": true,
+    "best_playbook": "C",
+    "core_score": 62.3,
+    "core_score_as_of_utc": "2026-11-30T06:08:30Z",
+    "signal_state": "WATCH",
+    "signal_state_label": "优先研究",
+    "signal_state_as_of_utc": "2026-11-30T06:08:30Z",
+    "signal_state_note": null,
+    "rs_btc_7d": 0.24171,
+    "vcpd_d1RS_5d": null,
+    "vcpd_d2RS_z": null,
+    "rs_leader": null,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_OSCILLATOR_REVERSION"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_V2_D2P_POS",
+     "A_V2_D2V_POS",
+     "A_CORE_RS_BTC_POS"
+    ],
+    "n_eff": {
+     "A_V2_D2P_POS": 209,
+     "A_V2_D2V_POS": 212,
+     "A_CORE_RS_BTC_POS": 213
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 0,
+    "security_veto": false,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": true,
+    "universe_tier": "EARLY_WATCH",
+    "security_status": "UNVERIFIED",
+    "listing_age_days": 414.6,
+    "vol24h_usdt": 1687281.0,
+    "early_reason": "LOW_VOLUME",
+    "size_cap_pct": 12.4,
+    "universe_score": 75.0,
+    "in_legacy_top7": false,
+    "close_4h": 0.07117,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
+    "fresh_trigger": [],
+    "meme_confirm": {
+     "vol_ratio": 0.6924668720453787,
+     "close": 0.07117,
+     "prev_high": 0.07451,
+     "rs_btc": 0.32709,
+     "security_status": "UNVERIFIED",
+     "ok": false,
+     "fails": [
+      "EARLY_NO_VOL_EXPANSION(<1.5x)",
+      "EARLY_NO_CLOSED_BREAKOUT"
+     ]
+    },
+    "n_obs_live": 16,
+    "cold_start_coin": true,
+    "micro": {
+     "basis_pct": -0.056,
+     "funding_rate_pct": -0.03483,
+     "oi_change_pct": -0.048,
+     "close_ratio": 0.742,
+     "vol_ratio": 0.665,
+     "label": "NEUTRAL",
+     "label_zh": "📊微观中性",
+     "bonus": 0.0,
+     "micro_trim": false,
+     "status": "OK",
+     "as_of": "2026-12-04T04:13:27Z",
+     "why": [],
+     "src": [
+      "HM_POSITION",
+      "TOP7"
+     ]
+    },
+    "dex": {
+     "buy_ratio_h6": 0.833,
+     "buy_ratio_h24": 0.543,
+     "liquidity_usd": 453718.0,
+     "chain": "ethereum",
+     "pair_url": "https://dexscreener.com/ethereum/0xec977f46467a3021785cff88894886e617abd65b",
+     "match_quality": "SYMBOL_SEARCH",
+     "status": "OK",
+     "trigger": true,
+     "wash_suspect": false,
+     "txns_h6": 24,
+     "txns_h24": 140,
+     "volume_h24_usd": 96197.0,
+     "avg_trade_usd_h24": 687.12,
+     "dex": "curve",
+     "base_address": "0x01791F726B4103694969820be083196cC7c045fF",
+     "as_of": "2026-12-04T04:12:57Z",
+     "factor_id": "S_DEX_BUY_PRESSURE",
+     "factor_state": "SHADOW"
+    }
+   },
+   {
+    "rank": 5,
+    "symbol": "PROS-USDT",
+    "base": "PROS",
+    "conviction": 63.8,
+    "conviction_rank": 5,
+    "observation_score": 0.75,
+    "shadow_active_score": 75.0,
+    "in_observation_book": true,
+    "best_playbook": "B",
+    "core_score": 66.2,
+    "core_score_as_of_utc": "2026-11-25T19:32:58Z",
+    "signal_state": "WATCH",
+    "signal_state_label": "优先研究",
+    "signal_state_as_of_utc": "2026-11-25T19:32:58Z",
+    "signal_state_note": null,
+    "rs_btc_7d": 0.01968,
+    "vcpd_d1RS_5d": null,
+    "vcpd_d2RS_z": null,
+    "rs_leader": null,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_TREND_MOMENTUM"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_V2_D2V_POS",
+     "A_CORE_VV_4H_POS",
+     "A_CORE_RS_BTC_POS"
+    ],
+    "n_eff": {
+     "A_V2_D2V_POS": 212,
+     "A_CORE_VV_4H_POS": 212,
+     "A_CORE_RS_BTC_POS": 213
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 0,
+    "security_veto": null,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": false,
+    "universe_tier": "EARLY_WATCH",
+    "security_status": "UNVERIFIED",
+    "listing_age_days": 204.6,
+    "vol24h_usdt": 1710057.0,
+    "early_reason": "LOW_VOLUME",
+    "size_cap_pct": 12.4,
+    "universe_score": 75.0,
+    "in_legacy_top7": false,
+    "close_4h": 0.6033,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
+    "fresh_trigger": [],
+    "meme_confirm": {
+     "vol_ratio": 1.433227005139489,
+     "close": 0.6033,
+     "prev_high": 0.6898,
+     "rs_btc": 0.01968,
+     "security_status": "UNVERIFIED",
+     "ok": false,
+     "fails": [
+      "EARLY_NO_VOL_EXPANSION(<1.5x)",
+      "EARLY_NO_CLOSED_BREAKOUT"
+     ]
+    },
+    "n_obs_live": 27,
+    "cold_start_coin": true,
+    "micro": {
+     "basis_pct": 0.0,
+     "funding_rate_pct": 0.005,
+     "oi_change_pct": 0.183,
+     "close_ratio": 0.5,
+     "vol_ratio": 1.55,
+     "label": "NEUTRAL",
+     "label_zh": "📊微观中性",
+     "bonus": 0.0,
+     "micro_trim": false,
+     "status": "OK",
+     "as_of": "2026-12-04T04:13:27Z",
+     "why": [],
+     "src": [
+      "TOP7"
+     ]
+    },
+    "dex": {
      "buy_ratio_h6": null,
      "buy_ratio_h24": null,
      "liquidity_usd": null,
-     "chain": "ethereum",
+     "chain": null,
      "pair_url": null,
-     "match_quality": "NO_POOL",
-     "status": "NO_POOL",
+     "match_quality": "NATIVE_NO_CONTRACT",
+     "status": "NATIVE_NO_CONTRACT",
      "trigger": false,
      "wash_suspect": false,
      "txns_h6": null,
@@ -496,28 +612,124 @@
      "avg_trade_usd_h24": null,
      "dex": null,
      "base_address": null,
-     "as_of": "2026-12-04T03:47:49Z",
+     "as_of": "2026-12-04T04:12:57Z",
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
    },
    {
-    "rank": 5,
-    "symbol": "ZEC-USDT",
-    "base": "ZEC",
-    "conviction": 64.5,
-    "conviction_rank": 5,
+    "rank": 6,
+    "symbol": "BIGTIME-USDT",
+    "base": "BIGTIME",
+    "conviction": 63.8,
+    "conviction_rank": 6,
     "observation_score": 0.75,
     "shadow_active_score": 75.0,
     "in_observation_book": false,
     "best_playbook": "C",
-    "core_score": 73.7,
-    "core_score_as_of_utc": "2026-12-04T03:39:28Z",
-    "signal_state": "PAPER_CANDIDATE",
-    "signal_state_label": "条件具备可建仓",
-    "signal_state_as_of_utc": "2026-12-04T03:39:28Z",
+    "core_score": 58.2,
+    "core_score_as_of_utc": "2026-11-27T09:39:49Z",
+    "signal_state": "WATCH",
+    "signal_state_label": "优先研究",
+    "signal_state_as_of_utc": "2026-11-27T09:39:49Z",
     "signal_state_note": null,
-    "rs_btc_7d": -0.00182,
+    "rs_btc_7d": 0.10521,
+    "vcpd_d1RS_5d": null,
+    "vcpd_d2RS_z": null,
+    "rs_leader": null,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_V2_D2V_POS",
+     "A_CORE_Q4H_IGNITION",
+     "A_CORE_VV_4H_POS"
+    ],
+    "n_eff": {
+     "A_V2_D2V_POS": 212,
+     "A_CORE_Q4H_IGNITION": 194,
+     "A_CORE_VV_4H_POS": 212
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 0,
+    "security_veto": false,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": false,
+    "universe_tier": "ESTABLISHED",
+    "security_status": "UNVERIFIED",
+    "listing_age_days": 1149.9,
+    "vol24h_usdt": 3419229.0,
+    "early_reason": null,
+    "size_cap_pct": 20,
+    "universe_score": 75.0,
+    "in_legacy_top7": false,
+    "close_4h": 0.00482,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
+    "fresh_trigger": [],
+    "meme_confirm": null,
+    "n_obs_live": 14,
+    "cold_start_coin": true,
+    "micro": {
+     "basis_pct": null,
+     "funding_rate_pct": null,
+     "oi_change_pct": null,
+     "close_ratio": null,
+     "vol_ratio": null,
+     "label": "NEUTRAL",
+     "label_zh": "📊微观中性",
+     "bonus": 0.0,
+     "micro_trim": false,
+     "status": "NO_READING",
+     "as_of": null,
+     "why": []
+    },
+    "dex": {
+     "buy_ratio_h6": null,
+     "buy_ratio_h24": null,
+     "liquidity_usd": null,
+     "chain": null,
+     "pair_url": null,
+     "match_quality": "NO_READING",
+     "status": "NO_READING",
+     "trigger": false,
+     "wash_suspect": false,
+     "txns_h6": null,
+     "txns_h24": null,
+     "volume_h24_usd": null,
+     "avg_trade_usd_h24": null,
+     "dex": null,
+     "base_address": null,
+     "as_of": null,
+     "factor_id": "S_DEX_BUY_PRESSURE",
+     "factor_state": "SHADOW"
+    }
+   },
+   {
+    "rank": 7,
+    "symbol": "ALGO-USDT",
+    "base": "ALGO",
+    "conviction": 53.9,
+    "conviction_rank": 7,
+    "observation_score": 0.625,
+    "shadow_active_score": 62.5,
+    "in_observation_book": false,
+    "best_playbook": "C",
+    "core_score": 57.4,
+    "core_score_as_of_utc": "2026-12-03T22:36:18Z",
+    "signal_state": "WATCH",
+    "signal_state_label": "优先研究",
+    "signal_state_as_of_utc": "2026-12-03T22:36:18Z",
+    "signal_state_note": null,
+    "rs_btc_7d": 0.29583,
     "vcpd_d1RS_5d": null,
     "vcpd_d2RS_z": null,
     "rs_leader": null,
@@ -534,208 +746,13 @@
     "active_hits": [
      "A_V2_D2P_POS",
      "A_V2_D2V_POS",
-     "A_CORE_Q4H_IGNITION",
      "A_CORE_VV_4H_POS",
      "A_CORE_RS_BTC_POS"
     ],
     "n_eff": {
      "A_V2_D2P_POS": 209,
      "A_V2_D2V_POS": 212,
-     "A_CORE_Q4H_IGNITION": 194,
      "A_CORE_VV_4H_POS": 212,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 0,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": false,
-    "universe_tier": "ESTABLISHED",
-    "security_status": "OK",
-    "listing_age_days": 374.5,
-    "vol24h_usdt": 4072535412.0,
-    "early_reason": null,
-    "size_cap_pct": 20,
-    "universe_score": 75.0,
-    "in_legacy_top7": false,
-    "close_4h": 944.3,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
-    "fresh_trigger": [],
-    "meme_confirm": null,
-    "n_obs_live": 45,
-    "cold_start_coin": false,
-    "micro": {
-     "basis_pct": 0.0383,
-     "funding_rate_pct": 0.00603,
-     "oi_change_pct": 6.291,
-     "close_ratio": 0.573,
-     "vol_ratio": 2.039,
-     "label": "NEUTRAL",
-     "label_zh": "📊微观中性",
-     "bonus": 0.0,
-     "micro_trim": false,
-     "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
-     "why": [],
-     "src": [
-      "TOP7"
-     ]
-    },
-    "dex": {
-     "buy_ratio_h6": null,
-     "buy_ratio_h24": null,
-     "liquidity_usd": null,
-     "chain": null,
-     "pair_url": null,
-     "match_quality": "NATIVE_NO_CONTRACT",
-     "status": "NATIVE_NO_CONTRACT",
-     "trigger": false,
-     "wash_suspect": false,
-     "txns_h6": null,
-     "txns_h24": null,
-     "volume_h24_usd": null,
-     "avg_trade_usd_h24": null,
-     "dex": null,
-     "base_address": null,
-     "as_of": "2026-12-04T03:47:49Z",
-     "factor_id": "S_DEX_BUY_PRESSURE",
-     "factor_state": "SHADOW"
-    }
-   },
-   {
-    "rank": 6,
-    "symbol": "HYPE-USDT",
-    "base": "HYPE",
-    "conviction": 64.5,
-    "conviction_rank": 6,
-    "observation_score": 0.75,
-    "shadow_active_score": 75.0,
-    "in_observation_book": false,
-    "best_playbook": "C",
-    "core_score": null,
-    "core_score_as_of_utc": "2026-12-02T19:32:33Z",
-    "signal_state": "WATCH",
-    "signal_state_label": "优先研究",
-    "signal_state_as_of_utc": "2026-12-02T19:32:33Z",
-    "signal_state_note": null,
-    "rs_btc_7d": 0.06103,
-    "vcpd_d1RS_5d": null,
-    "vcpd_d2RS_z": null,
-    "rs_leader": null,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "n_fam": 2,
-    "warn_families": [],
-    "super_resonance": false,
-    "active_hits": [
-     "A_V2_D2P_POS",
-     "A_V2_D2V_POS",
-     "A_CORE_Q4H_IGNITION",
-     "A_CORE_VV_4H_POS",
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
-     "A_V2_D2P_POS": 209,
-     "A_V2_D2V_POS": 212,
-     "A_CORE_Q4H_IGNITION": 194,
-     "A_CORE_VV_4H_POS": 212,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 0,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": false,
-    "universe_tier": "ESTABLISHED",
-    "security_status": "UNVERIFIED",
-    "listing_age_days": 394.5,
-    "vol24h_usdt": 673208580.0,
-    "early_reason": null,
-    "size_cap_pct": 20,
-    "universe_score": 75.0,
-    "in_legacy_top7": false,
-    "close_4h": 65.29,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
-    "fresh_trigger": [],
-    "meme_confirm": null,
-    "n_obs_live": 45,
-    "cold_start_coin": false,
-    "micro": {
-     "basis_pct": 0.0469,
-     "funding_rate_pct": 0.01,
-     "oi_change_pct": 2.566,
-     "close_ratio": 0.643,
-     "vol_ratio": 1.953,
-     "label": "NEUTRAL",
-     "label_zh": "📊微观中性",
-     "bonus": 0.0,
-     "micro_trim": false,
-     "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
-     "why": [],
-     "src": [
-      "TOP7"
-     ]
-    },
-    "dex": {
-     "buy_ratio_h6": 0.5,
-     "buy_ratio_h24": 0.5,
-     "liquidity_usd": 1457652901.0,
-     "chain": "solana",
-     "pair_url": "https://dexscreener.com/solana/hjf6x1ep2qgh9jxsidajssas6cmxxzryqjdu1lphxvmg",
-     "match_quality": "SYMBOL_SEARCH",
-     "status": "OK",
-     "trigger": false,
-     "wash_suspect": false,
-     "txns_h6": 32,
-     "txns_h24": 118,
-     "volume_h24_usd": 446169.0,
-     "avg_trade_usd_h24": 3781.09,
-     "dex": "raydium",
-     "base_address": "HBcEPw24UbiJ6qsFDLsFfUDVq7TyoYurhpZRXZKAEFAL",
-     "as_of": "2026-12-04T03:47:49Z",
-     "factor_id": "S_DEX_BUY_PRESSURE",
-     "factor_state": "SHADOW"
-    }
-   },
-   {
-    "rank": 7,
-    "symbol": "PROS-USDT",
-    "base": "PROS",
-    "conviction": 63.8,
-    "conviction_rank": 7,
-    "observation_score": 0.75,
-    "shadow_active_score": 75.0,
-    "in_observation_book": true,
-    "best_playbook": "B",
-    "core_score": 66.2,
-    "core_score_as_of_utc": "2026-11-25T19:32:58Z",
-    "signal_state": "WATCH",
-    "signal_state_label": "优先研究",
-    "signal_state_as_of_utc": "2026-11-25T19:32:58Z",
-    "signal_state_note": null,
-    "rs_btc_7d": 0.01208,
-    "vcpd_d1RS_5d": null,
-    "vcpd_d2RS_z": null,
-    "rs_leader": null,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM"
-    ],
-    "n_fam": 1,
-    "warn_families": [
-     "FAMILY_TREND_MOMENTUM"
-    ],
-    "super_resonance": false,
-    "active_hits": [
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
      "A_CORE_RS_BTC_POS": 213
     },
     "cold_start": false,
@@ -745,47 +762,33 @@
     "veto_reason": null,
     "mf_state": null,
     "hm_held": false,
-    "universe_tier": "EARLY_WATCH",
-    "security_status": "UNVERIFIED",
-    "listing_age_days": 204.6,
-    "vol24h_usdt": 1710057.0,
-    "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6,
-    "universe_score": 75.0,
+    "universe_tier": "ESTABLISHED",
+    "security_status": "OK",
+    "listing_age_days": 2134.7,
+    "vol24h_usdt": 84920891.0,
+    "early_reason": null,
+    "size_cap_pct": 20,
+    "universe_score": 62.5,
     "in_legacy_top7": false,
-    "close_4h": 0.5932,
-    "bar_close_utc": "2026-12-04T00:00:00Z",
+    "close_4h": 0.09619,
+    "bar_close_utc": "2026-12-04T04:00:00Z",
     "fresh_trigger": [],
-    "meme_confirm": {
-     "vol_ratio": 0.3574466950792391,
-     "close": 0.5932,
-     "prev_high": 0.6898,
-     "rs_btc": 0.01208,
-     "security_status": "UNVERIFIED",
-     "ok": false,
-     "fails": [
-      "EARLY_NO_VOL_EXPANSION(<1.5x)",
-      "EARLY_NO_CLOSED_BREAKOUT"
-     ]
-    },
-    "n_obs_live": 26,
-    "cold_start_coin": true,
+    "meme_confirm": null,
+    "n_obs_live": 46,
+    "cold_start_coin": false,
     "micro": {
-     "basis_pct": 0.0164,
-     "funding_rate_pct": 0.005,
-     "oi_change_pct": -0.674,
-     "close_ratio": 0.388,
-     "vol_ratio": 0.392,
+     "basis_pct": null,
+     "funding_rate_pct": null,
+     "oi_change_pct": null,
+     "close_ratio": null,
+     "vol_ratio": null,
      "label": "NEUTRAL",
      "label_zh": "📊微观中性",
      "bonus": 0.0,
      "micro_trim": false,
-     "status": "OK",
-     "as_of": "2026-12-04T03:47:48Z",
-     "why": [],
-     "src": [
-      "TOP7"
-     ]
+     "status": "NO_READING",
+     "as_of": null,
+     "why": []
     },
     "dex": {
      "buy_ratio_h6": null,
@@ -793,8 +796,8 @@
      "liquidity_usd": null,
      "chain": null,
      "pair_url": null,
-     "match_quality": "NATIVE_NO_CONTRACT",
-     "status": "NATIVE_NO_CONTRACT",
+     "match_quality": "NO_READING",
+     "status": "NO_READING",
      "trigger": false,
      "wash_suspect": false,
      "txns_h6": null,
@@ -803,7 +806,7 @@
      "avg_trade_usd_h24": null,
      "dex": null,
      "base_address": null,
-     "as_of": "2026-12-04T03:47:49Z",
+     "as_of": null,
      "factor_id": "S_DEX_BUY_PRESSURE",
      "factor_state": "SHADOW"
     }
@@ -811,267 +814,45 @@
   ],
   "errors": null,
   "universe": {
-   "n": 93,
+   "n": 121,
    "counts": {
-    "ESTABLISHED": 87,
-    "NEW_MEME": 6,
-    "EARLY_WATCH": 75
+    "ESTABLISHED": 114,
+    "NEW_MEME": 7,
+    "EARLY_WATCH": 92
    },
-   "built_at_utc": "2026-12-03T00:11:39Z",
-   "note": "stale cache (build not allowed here)",
-   "eligible": 137,
-   "fetched_uni": 52
+   "built_at_utc": "2026-12-04T00:05:58Z",
+   "note": "cached 2026-12-04T00:05:58Z",
+   "eligible": 162,
+   "fetched_uni": 78
   },
   "rule": "vcpd-2.0 runner2 ordering over whitelist + universe; NEW_MEME score - 0.15 and only with RS(BTC) > 0 and security != VETO"
  },
  "top7_legacy": {
   "status": "OK",
-  "as_of_utc": "2026-12-04T00:03:33Z",
-  "age_minutes": 224.3,
-  "bar_close_sast": "2026-12-04 02:00",
+  "as_of_utc": "2026-12-04T04:11:01Z",
+  "age_minutes": 8.3,
+  "bar_close_sast": "2026-12-04 06:00",
   "source": "out/vcpd/latest2.json (rank/order) + out/shadow/latest_shadow.json (conviction/families/N_eff) + ledger.sqlite (core state) + out/snapshot.json (RS)",
   "items": [
    {
     "rank": 1,
-    "symbol": "AAVE-USDT",
-    "base": "AAVE",
-    "conviction": 53.1,
+    "symbol": "RENDER-USDT",
+    "base": "RENDER",
+    "conviction": 42.5,
     "conviction_rank": 1,
-    "observation_score": 0.625,
-    "shadow_active_score": 62.5,
+    "observation_score": 0.5,
+    "shadow_active_score": 50.0,
     "in_observation_book": false,
     "best_playbook": "C",
-    "core_score": 58.7,
-    "core_score_as_of_utc": "2026-11-06T17:32:46Z",
+    "core_score": 60.7,
+    "core_score_as_of_utc": "2026-11-27T20:40:27Z",
     "signal_state": "WATCH",
     "signal_state_label": "优先研究",
-    "signal_state_as_of_utc": "2026-11-06T17:32:46Z",
+    "signal_state_as_of_utc": "2026-11-27T20:40:27Z",
     "signal_state_note": null,
-    "rs_btc_7d": -0.02878,
-    "vcpd_d1RS_5d": 0.125756,
-    "vcpd_d2RS_z": 1.488385,
-    "rs_leader": true,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "n_fam": 2,
-    "warn_families": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "super_resonance": false,
-    "active_hits": [
-     "A_V2_D2P_POS",
-     "A_V2_D2V_POS",
-     "A_CORE_VV_4H_POS",
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
-     "A_V2_D2P_POS": 209,
-     "A_V2_D2V_POS": 212,
-     "A_CORE_VV_4H_POS": 212,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 189,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": false,
-    "universe_tier": "ESTABLISHED",
-    "security_status": "OK",
-    "listing_age_days": 2134.7,
-    "vol24h_usdt": 55235335.0,
-    "early_reason": null,
-    "size_cap_pct": 20
-   },
-   {
-    "rank": 2,
-    "symbol": "SUI-USDT",
-    "base": "SUI",
-    "conviction": 53.1,
-    "conviction_rank": 2,
-    "observation_score": 0.625,
-    "shadow_active_score": 62.5,
-    "in_observation_book": false,
-    "best_playbook": "C",
-    "core_score": 56.5,
-    "core_score_as_of_utc": "2026-11-04T18:35:03Z",
-    "signal_state": "WATCH",
-    "signal_state_label": "优先研究",
-    "signal_state_as_of_utc": "2026-11-04T18:35:03Z",
-    "signal_state_note": null,
-    "rs_btc_7d": 0.00717,
-    "vcpd_d1RS_5d": 0.108343,
-    "vcpd_d2RS_z": 1.128816,
-    "rs_leader": true,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "n_fam": 2,
-    "warn_families": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "super_resonance": false,
-    "active_hits": [
-     "A_V2_D2P_POS",
-     "A_V2_D2V_POS",
-     "A_CORE_VV_4H_POS",
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
-     "A_V2_D2P_POS": 209,
-     "A_V2_D2V_POS": 212,
-     "A_CORE_VV_4H_POS": 212,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 185,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": false,
-    "universe_tier": "ESTABLISHED",
-    "security_status": "UNVERIFIED",
-    "listing_age_days": 1310.5,
-    "vol24h_usdt": 134919376.0,
-    "early_reason": null,
-    "size_cap_pct": 20
-   },
-   {
-    "rank": 3,
-    "symbol": "TAO-USDT",
-    "base": "TAO",
-    "conviction": 53.1,
-    "conviction_rank": 3,
-    "observation_score": 0.625,
-    "shadow_active_score": 62.5,
-    "in_observation_book": false,
-    "best_playbook": "C",
-    "core_score": null,
-    "core_score_as_of_utc": "2026-10-21T14:02:06Z",
-    "signal_state": "REJECT",
-    "signal_state_label": "VETO",
-    "signal_state_as_of_utc": "2026-10-21T14:02:06Z",
-    "signal_state_note": null,
-    "rs_btc_7d": -0.00325,
-    "vcpd_d1RS_5d": 0.082408,
-    "vcpd_d2RS_z": 1.060169,
-    "rs_leader": true,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "n_fam": 2,
-    "warn_families": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "super_resonance": false,
-    "active_hits": [
-     "A_V2_D2P_POS",
-     "A_V2_D2V_POS",
-     "A_CORE_VV_4H_POS",
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
-     "A_V2_D2P_POS": 209,
-     "A_V2_D2V_POS": 212,
-     "A_CORE_VV_4H_POS": 212,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 14,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": false,
-    "universe_tier": "ESTABLISHED",
-    "security_status": "OK",
-    "listing_age_days": 156.5,
-    "vol24h_usdt": 45537169.0,
-    "early_reason": null,
-    "size_cap_pct": 20
-   },
-   {
-    "rank": 4,
-    "symbol": "BNB-USDT",
-    "base": "BNB",
-    "conviction": 53.1,
-    "conviction_rank": 4,
-    "observation_score": 0.625,
-    "shadow_active_score": 62.5,
-    "in_observation_book": false,
-    "best_playbook": "C",
-    "core_score": 55.4,
-    "core_score_as_of_utc": "2026-10-21T10:17:04Z",
-    "signal_state": "PAPER_CANDIDATE",
-    "signal_state_label": "条件具备可建仓",
-    "signal_state_as_of_utc": "2026-10-21T10:17:04Z",
-    "signal_state_note": null,
-    "rs_btc_7d": 0.00518,
-    "vcpd_d1RS_5d": 0.05489,
-    "vcpd_d2RS_z": 0.953518,
-    "rs_leader": true,
-    "families_resonating": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "n_fam": 2,
-    "warn_families": [
-     "FAMILY_TREND_MOMENTUM",
-     "FAMILY_VOLUME_ORDERFLOW"
-    ],
-    "super_resonance": false,
-    "active_hits": [
-     "A_V2_D2V_POS",
-     "A_CORE_VV_4H_POS",
-     "A_CORE_RS_BTC_POS"
-    ],
-    "n_eff": {
-     "A_V2_D2V_POS": 212,
-     "A_CORE_VV_4H_POS": 212,
-     "A_CORE_RS_BTC_POS": 213
-    },
-    "cold_start": false,
-    "cold_start_factors": null,
-    "hist_top7_n_eff": 193,
-    "security_veto": false,
-    "veto_reason": null,
-    "mf_state": null,
-    "hm_held": false,
-    "universe_tier": "ESTABLISHED",
-    "security_status": "OK",
-    "listing_age_days": 1444.5,
-    "vol24h_usdt": 130902950.0,
-    "early_reason": null,
-    "size_cap_pct": 20
-   },
-   {
-    "rank": 5,
-    "symbol": "ONDO-USDT",
-    "base": "ONDO",
-    "conviction": 53.1,
-    "conviction_rank": 5,
-    "observation_score": 0.625,
-    "shadow_active_score": 62.5,
-    "in_observation_book": false,
-    "best_playbook": "C",
-    "core_score": null,
-    "core_score_as_of_utc": "2026-12-03T23:39:40Z",
-    "signal_state": "REJECT",
-    "signal_state_label": "VETO",
-    "signal_state_as_of_utc": "2026-12-03T23:39:40Z",
-    "signal_state_note": null,
-    "rs_btc_7d": -0.01941,
-    "vcpd_d1RS_5d": 0.043851,
-    "vcpd_d2RS_z": 0.235591,
+    "rs_btc_7d": -0.00917,
+    "vcpd_d1RS_5d": 0.05389,
+    "vcpd_d2RS_z": 0.13404,
     "rs_leader": false,
     "families_resonating": [
      "FAMILY_TREND_MOMENTUM",
@@ -1095,26 +876,80 @@
     },
     "cold_start": false,
     "cold_start_factors": null,
-    "hist_top7_n_eff": 131,
+    "hist_top7_n_eff": 130,
     "security_veto": false,
     "veto_reason": null,
     "mf_state": null,
     "hm_held": false,
     "universe_tier": "ESTABLISHED",
     "security_status": "OK",
-    "listing_age_days": 857.7,
-    "vol24h_usdt": 32982012.0,
+    "listing_age_days": 871.7,
+    "vol24h_usdt": 7592849.0,
     "early_reason": null,
     "size_cap_pct": 20
    },
    {
-    "rank": 6,
-    "symbol": "PENDLE-USDT",
-    "base": "PENDLE",
+    "rank": 2,
+    "symbol": "FET-USDT",
+    "base": "FET",
     "conviction": 42.5,
-    "conviction_rank": 6,
+    "conviction_rank": 2,
     "observation_score": 0.5,
     "shadow_active_score": 50.0,
+    "in_observation_book": false,
+    "best_playbook": "C",
+    "core_score": 58.1,
+    "core_score_as_of_utc": "2026-11-27T07:06:18Z",
+    "signal_state": "PAPER_CANDIDATE",
+    "signal_state_label": "条件具备可建仓",
+    "signal_state_as_of_utc": "2026-11-27T07:06:18Z",
+    "signal_state_note": null,
+    "rs_btc_7d": 0.09584,
+    "vcpd_d1RS_5d": 0.065208,
+    "vcpd_d2RS_z": -0.730626,
+    "rs_leader": false,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_V2_D2V_POS",
+     "A_CORE_VV_4H_POS",
+     "A_CORE_RS_BTC_POS"
+    ],
+    "n_eff": {
+     "A_V2_D2V_POS": 212,
+     "A_CORE_VV_4H_POS": 212,
+     "A_CORE_RS_BTC_POS": 213
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 170,
+    "security_veto": false,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": false,
+    "universe_tier": "ESTABLISHED",
+    "security_status": "VETO",
+    "listing_age_days": 1105.6,
+    "vol24h_usdt": 5588154.0,
+    "early_reason": null,
+    "size_cap_pct": 20
+   },
+   {
+    "rank": 3,
+    "symbol": "PENDLE-USDT",
+    "base": "PENDLE",
+    "conviction": 31.9,
+    "conviction_rank": 3,
+    "observation_score": 0.375,
+    "shadow_active_score": 37.5,
     "in_observation_book": false,
     "best_playbook": "C",
     "core_score": 55.0,
@@ -1139,13 +974,11 @@
     "super_resonance": false,
     "active_hits": [
      "A_V2_D2P_POS",
-     "A_V2_D2V_POS",
      "A_CORE_VV_4H_POS",
      "A_CORE_RS_BTC_POS"
     ],
     "n_eff": {
      "A_V2_D2P_POS": 209,
-     "A_V2_D2V_POS": 212,
      "A_CORE_VV_4H_POS": 212,
      "A_CORE_RS_BTC_POS": 213
     },
@@ -1164,13 +997,13 @@
     "size_cap_pct": 20
    },
    {
-    "rank": 7,
+    "rank": 4,
     "symbol": "ETH-USDT",
     "base": "ETH",
-    "conviction": 42.5,
-    "conviction_rank": 7,
-    "observation_score": 0.5,
-    "shadow_active_score": 50.0,
+    "conviction": 31.9,
+    "conviction_rank": 4,
+    "observation_score": 0.375,
+    "shadow_active_score": 37.5,
     "in_observation_book": false,
     "best_playbook": "C",
     "core_score": 63.3,
@@ -1195,13 +1028,11 @@
     "super_resonance": false,
     "active_hits": [
      "A_V2_D2P_POS",
-     "A_V2_D2V_POS",
      "A_CORE_VV_4H_POS",
      "A_CORE_RS_BTC_POS"
     ],
     "n_eff": {
      "A_V2_D2P_POS": 209,
-     "A_V2_D2V_POS": 212,
      "A_CORE_VV_4H_POS": 212,
      "A_CORE_RS_BTC_POS": 213
     },
@@ -1218,6 +1049,165 @@
     "vol24h_usdt": 15904148019.0,
     "early_reason": null,
     "size_cap_pct": 20
+   },
+   {
+    "rank": 5,
+    "symbol": "AAVE-USDT",
+    "base": "AAVE",
+    "conviction": 31.9,
+    "conviction_rank": 5,
+    "observation_score": 0.375,
+    "shadow_active_score": 37.5,
+    "in_observation_book": false,
+    "best_playbook": "C",
+    "core_score": 58.7,
+    "core_score_as_of_utc": "2026-11-06T17:32:46Z",
+    "signal_state": "WATCH",
+    "signal_state_label": "优先研究",
+    "signal_state_as_of_utc": "2026-11-06T17:32:46Z",
+    "signal_state_note": null,
+    "rs_btc_7d": -0.02878,
+    "vcpd_d1RS_5d": 0.125756,
+    "vcpd_d2RS_z": 1.488385,
+    "rs_leader": true,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_V2_D2P_POS",
+     "A_CORE_VV_4H_POS",
+     "A_CORE_RS_BTC_POS"
+    ],
+    "n_eff": {
+     "A_V2_D2P_POS": 209,
+     "A_CORE_VV_4H_POS": 212,
+     "A_CORE_RS_BTC_POS": 213
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 189,
+    "security_veto": false,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": false,
+    "universe_tier": "ESTABLISHED",
+    "security_status": "OK",
+    "listing_age_days": 2134.7,
+    "vol24h_usdt": 55235335.0,
+    "early_reason": null,
+    "size_cap_pct": 20
+   },
+   {
+    "rank": 6,
+    "symbol": "SOL-USDT",
+    "base": "SOL",
+    "conviction": 31.9,
+    "conviction_rank": 6,
+    "observation_score": 0.375,
+    "shadow_active_score": 37.5,
+    "in_observation_book": false,
+    "best_playbook": "C",
+    "core_score": 55.7,
+    "core_score_as_of_utc": "2026-12-01T13:08:46Z",
+    "signal_state": "PAPER_CANDIDATE",
+    "signal_state_label": "条件具备可建仓",
+    "signal_state_as_of_utc": "2026-12-01T13:08:46Z",
+    "signal_state_note": null,
+    "rs_btc_7d": 0.01921,
+    "vcpd_d1RS_5d": 0.091188,
+    "vcpd_d2RS_z": 1.142058,
+    "rs_leader": true,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_TREND_MOMENTUM"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_CORE_VV_4H_POS",
+     "A_CORE_RS_BTC_POS"
+    ],
+    "n_eff": {
+     "A_CORE_VV_4H_POS": 212,
+     "A_CORE_RS_BTC_POS": 213
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 187,
+    "security_veto": false,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": false,
+    "universe_tier": "ESTABLISHED",
+    "security_status": "OK",
+    "listing_age_days": 2134.7,
+    "vol24h_usdt": 2302011345.0,
+    "early_reason": null,
+    "size_cap_pct": 20
+   },
+   {
+    "rank": 7,
+    "symbol": "SUI-USDT",
+    "base": "SUI",
+    "conviction": 31.9,
+    "conviction_rank": 7,
+    "observation_score": 0.375,
+    "shadow_active_score": 37.5,
+    "in_observation_book": false,
+    "best_playbook": "C",
+    "core_score": 56.5,
+    "core_score_as_of_utc": "2026-11-04T18:35:03Z",
+    "signal_state": "WATCH",
+    "signal_state_label": "优先研究",
+    "signal_state_as_of_utc": "2026-11-04T18:35:03Z",
+    "signal_state_note": null,
+    "rs_btc_7d": 0.00717,
+    "vcpd_d1RS_5d": 0.108343,
+    "vcpd_d2RS_z": 1.128816,
+    "rs_leader": true,
+    "families_resonating": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "n_fam": 2,
+    "warn_families": [
+     "FAMILY_TREND_MOMENTUM",
+     "FAMILY_VOLUME_ORDERFLOW"
+    ],
+    "super_resonance": false,
+    "active_hits": [
+     "A_V2_D2P_POS",
+     "A_CORE_VV_4H_POS",
+     "A_CORE_RS_BTC_POS"
+    ],
+    "n_eff": {
+     "A_V2_D2P_POS": 209,
+     "A_CORE_VV_4H_POS": 212,
+     "A_CORE_RS_BTC_POS": 213
+    },
+    "cold_start": false,
+    "cold_start_factors": null,
+    "hist_top7_n_eff": 185,
+    "security_veto": false,
+    "veto_reason": null,
+    "mf_state": null,
+    "hm_held": false,
+    "universe_tier": "ESTABLISHED",
+    "security_status": "UNVERIFIED",
+    "listing_age_days": 1310.5,
+    "vol24h_usdt": 134919376.0,
+    "early_reason": null,
+    "size_cap_pct": 20
    }
   ],
   "errors": null,
@@ -1226,7 +1216,7 @@
  "mf": {
   "status": "OK",
   "as_of_utc": "2026-11-28T07:11:03Z",
-  "age_minutes": 8436.8,
+  "age_minutes": 8468.3,
   "rule_version": "CQS-MF-0.2",
   "tier": "ROTATION_SELECTIVE",
   "old_gate_shadow": "ON(HARD)",
@@ -1252,7 +1242,7 @@
     "listing_age_days": 1898.7,
     "vol24h_usdt": 2410721.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    },
    {
     "symbol": "SENT-USDT",
@@ -1294,7 +1284,7 @@
     "listing_age_days": 1898.7,
     "vol24h_usdt": 2410721.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6,
+    "size_cap_pct": 12.4,
     "threshold": 70,
     "meme_confirm": null
    },
@@ -1435,62 +1425,88 @@
  },
  "hm": {
   "status": "OK",
-  "as_of_utc": "2026-12-04T00:05:43Z",
-  "age_minutes": 222.1,
+  "as_of_utc": "2026-12-04T04:13:16Z",
+  "age_minutes": 6.1,
   "rule_version": "CQS-HM-0.1",
-  "bar_close_sast": "12-04 02:00",
+  "bar_close_sast": "12-04 06:00",
   "tier": "CRASH_DEFENSIVE",
   "tier_rule": {
    "cap": 0.0,
    "max_pos": 0
   },
   "start_equity_usdt": 150.0,
-  "paper_equity_usdt": 118.58,
+  "paper_equity_usdt": 120.83,
   "cash_usdt": 47.2,
-  "exposure_frac": 0.602,
+  "exposure_frac": 0.6094,
   "n_positions": 1,
-  "runner_count": 0,
+  "runner_count": 1,
   "positions": [
    {
     "symbol": "YB-USDT",
     "src": "VCPD2_C",
     "entry_price": 0.06835829,
-    "close": 0.06899,
-    "stop": 0.058200869419219314,
-    "stage": "NORMAL",
-    "runner": false,
+    "close": 0.07117,
+    "stop": 0.06835829,
+    "stage": "RUNNER",
+    "runner": true,
     "stage1_done": false,
-    "unrealized_pct": 0.924,
+    "unrealized_pct": 4.113,
     "peak_pct": 6.41,
-    "value_usdt": 71.38,
-    "weight": 0.602,
+    "value_usdt": 73.64,
+    "weight": 0.6094,
     "since_sast": "12-02 18:00",
     "universe_tier": "EARLY_WATCH",
     "security_status": "UNVERIFIED",
     "listing_age_days": 414.6,
     "vol24h_usdt": 1687281.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6,
+    "size_cap_pct": 12.4,
     "micro": {
-     "basis_pct": 0.2751,
-     "funding_rate_pct": -0.02151,
-     "oi_change_pct": 0.027,
-     "close_ratio": 0.809,
-     "vol_ratio": 0.246,
+     "basis_pct": -0.056,
+     "funding_rate_pct": -0.03483,
+     "oi_change_pct": -0.059,
+     "close_ratio": 0.742,
+     "vol_ratio": 0.665,
      "label": "NEUTRAL",
      "label_zh": "📊微观中性",
      "bonus": 0.0,
      "micro_trim": false,
      "status": "OK",
-     "as_of": "2026-12-04T00:05:53Z",
+     "as_of": "2026-12-04T04:13:26Z",
      "why": []
     },
     "micro_trim": false
    }
   ],
-  "pending": [],
+  "pending": [
+   {
+    "side": "SELL",
+    "sym": "YB",
+    "notional": null,
+    "pct": null,
+    "src": null,
+    "frac": 0.5,
+    "why": "CONV_DROP"
+   }
+  ],
   "candidates": [],
   "watch_top": [
+   {
+    "symbol": "NIGHT-USDT",
+    "conviction": 85.8,
+    "top7": true,
+    "bca_ok": false,
+    "bca_fails": [
+     "READY<88%",
+     "NOT_WITHIN_3%_BELOW_TRIGGER"
+    ],
+    "universe_tier": "ESTABLISHED",
+    "security_status": "VETO",
+    "listing_age_days": 359.6,
+    "vol24h_usdt": 14371805.0,
+    "early_reason": null,
+    "size_cap_pct": 20
+   },
    {
     "symbol": "SPACE-USDT",
     "conviction": 85.8,
@@ -1505,22 +1521,6 @@
     "security_status": "OK",
     "listing_age_days": 314.5,
     "vol24h_usdt": 5707104.0,
-    "early_reason": null,
-    "size_cap_pct": 20
-   },
-   {
-    "symbol": "NIGHT-USDT",
-    "conviction": 85.8,
-    "top7": true,
-    "bca_ok": false,
-    "bca_fails": [
-     "READY<88%",
-     "NOT_WITHIN_3%_BELOW_TRIGGER"
-    ],
-    "universe_tier": "ESTABLISHED",
-    "security_status": "VETO",
-    "listing_age_days": 359.6,
-    "vol24h_usdt": 14371805.0,
     "early_reason": null,
     "size_cap_pct": 20
    },
@@ -1542,23 +1542,6 @@
     "size_cap_pct": 20
    },
    {
-    "symbol": "YB-USDT",
-    "conviction": 85.8,
-    "top7": true,
-    "bca_ok": false,
-    "bca_fails": [
-     "TOP7_STREAK",
-     "READY<88%",
-     "NOT_WITHIN_3%_BELOW_TRIGGER"
-    ],
-    "universe_tier": "EARLY_WATCH",
-    "security_status": "UNVERIFIED",
-    "listing_age_days": 414.6,
-    "vol24h_usdt": 1687281.0,
-    "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
-   },
-   {
     "symbol": "NES-USDT",
     "conviction": 85.0,
     "top7": false,
@@ -1574,10 +1557,10 @@
     "listing_age_days": 162.5,
     "vol24h_usdt": 6575444.0,
     "early_reason": null,
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    },
    {
-    "symbol": "ZEC-USDT",
+    "symbol": "YB-USDT",
     "conviction": 64.5,
     "top7": true,
     "bca_ok": false,
@@ -1586,17 +1569,17 @@
      "READY<88%",
      "NOT_WITHIN_3%_BELOW_TRIGGER"
     ],
-    "universe_tier": "ESTABLISHED",
-    "security_status": "OK",
-    "listing_age_days": 374.5,
-    "vol24h_usdt": 4072535412.0,
-    "early_reason": null,
-    "size_cap_pct": 20
+    "universe_tier": "EARLY_WATCH",
+    "security_status": "UNVERIFIED",
+    "listing_age_days": 414.6,
+    "vol24h_usdt": 1687281.0,
+    "early_reason": "LOW_VOLUME",
+    "size_cap_pct": 12.4
    },
    {
-    "symbol": "HYPE-USDT",
-    "conviction": 64.5,
-    "top7": true,
+    "symbol": "BIGTIME-USDT",
+    "conviction": 63.8,
+    "top7": false,
     "bca_ok": false,
     "bca_fails": [
      "TOP7_STREAK",
@@ -1605,10 +1588,28 @@
     ],
     "universe_tier": "ESTABLISHED",
     "security_status": "UNVERIFIED",
-    "listing_age_days": 394.5,
-    "vol24h_usdt": 673208580.0,
+    "listing_age_days": 1149.9,
+    "vol24h_usdt": 3419229.0,
     "early_reason": null,
     "size_cap_pct": 20
+   },
+   {
+    "symbol": "PROS-USDT",
+    "conviction": 63.8,
+    "top7": true,
+    "bca_ok": false,
+    "bca_fails": [
+     "TOP7_STREAK",
+     "READY<88%",
+     "NOT_WITHIN_3%_BELOW_TRIGGER",
+     "4H<EMA10"
+    ],
+    "universe_tier": "EARLY_WATCH",
+    "security_status": "UNVERIFIED",
+    "listing_age_days": 204.6,
+    "vol24h_usdt": 1710057.0,
+    "early_reason": "LOW_VOLUME",
+    "size_cap_pct": 12.4
    }
   ],
   "n_closed": 20,
@@ -1617,8 +1618,8 @@
   "meme_rules": null,
   "meme_skips": null,
   "universe": {
-   "n_symbols": 165,
-   "built_at_utc": "2026-12-03T00:11:39Z"
+   "n_symbols": 202,
+   "built_at_utc": "2026-12-04T00:05:58Z"
   },
   "net_deposits_usdt": 50.0,
   "deposits": [
@@ -1630,40 +1631,40 @@
    }
   ],
   "capital_base_usdt": 200.0,
-  "pnl_ex_deposits_usdt": -81.42,
-  "twr_pct": -40.71,
+  "pnl_ex_deposits_usdt": -79.17,
+  "twr_pct": -39.583,
   "early_rules": null,
   "min_order_usdt": 15.0,
   "variant_micro": {
    "variant": "HM-MICRO",
-   "equity": 118.5794266384122,
+   "equity": 120.8349731878438,
    "cash": 47.19862092956545,
    "start_equity": 200.0,
    "n_closed": 20,
    "realized": -82.00344767608641,
-   "twr": -0.4071028668079395,
+   "twr": -0.39582513406078146,
    "started_sast": "10-17 18:00",
-   "bar_sast": "12-04 02:00",
-   "exposure": 0.601966190362097,
-   "micro_runtime_s": 1.35,
+   "bar_sast": "12-04 06:00",
+   "exposure": 0.6093960243100074,
+   "micro_runtime_s": 0.99,
    "positions": [
     {
      "symbol": "YB",
-     "stage": "NORMAL",
-     "unreal": 0.0092411615328587,
-     "value": 71.38080570884675,
+     "stage": "RUNNER",
+     "unreal": 0.04113195341779319,
+     "value": 73.63635225827835,
      "micro": {
-      "basis_pct": 0.2751,
-      "funding_rate_pct": -0.02151,
-      "oi_change_pct": 0.027,
-      "close_ratio": 0.809,
-      "vol_ratio": 0.246,
+      "basis_pct": -0.056,
+      "funding_rate_pct": -0.03483,
+      "oi_change_pct": -0.059,
+      "close_ratio": 0.742,
+      "vol_ratio": 0.665,
       "label": "NEUTRAL",
       "label_zh": "📊微观中性",
       "bonus": 0.0,
       "micro_trim": false,
       "status": "OK",
-      "as_of": "2026-12-04T00:05:53Z",
+      "as_of": "2026-12-04T04:13:26Z",
       "why": []
      },
      "micro_trim": false
@@ -1675,7 +1676,7 @@
  "vetoes": {
   "status": "OK",
   "as_of_utc": "2026-11-30T06:08:30Z",
-  "age_minutes": 5619.4,
+  "age_minutes": 5650.9,
   "items": [
    {
     "symbol": "onchain:base:0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
@@ -1702,7 +1703,7 @@
     "listing_age_days": 1448.7,
     "vol24h_usdt": 1953042.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    },
    {
     "symbol": "GMX",
@@ -1715,7 +1716,7 @@
     "listing_age_days": 1428.7,
     "vol24h_usdt": 732094.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    },
    {
     "symbol": "GRT",
@@ -1728,7 +1729,7 @@
     "listing_age_days": 2134.7,
     "vol24h_usdt": 715782.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    },
    {
     "symbol": "RSR",
@@ -1741,7 +1742,7 @@
     "listing_age_days": 2134.7,
     "vol24h_usdt": 1035126.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    },
    {
     "symbol": "YFI",
@@ -1754,7 +1755,7 @@
     "listing_age_days": 2134.7,
     "vol24h_usdt": 1682341.0,
     "early_reason": "LOW_VOLUME",
-    "size_cap_pct": 12.6
+    "size_cap_pct": 12.4
    }
   ],
   "scope": "latest core run (CEX structure/whale vetoes + on-chain security vetoes) + latest MF run"
@@ -1762,7 +1763,7 @@
  "universe": {
   "status": "OK",
   "as_of_utc": "2026-12-04T00:05:58Z",
-  "age_minutes": 221.9,
+  "age_minutes": 253.4,
   "schema": "cqs-universe-v1",
   "rule_version": "CQS-UNI-1.1",
   "config_hash": "dd9b36285f3c",
@@ -1840,8 +1841,8 @@
   },
   "size_cap_pct": {
    "ESTABLISHED": 20,
-   "NEW_MEME": 12.6,
-   "EARLY_WATCH": 12.6
+   "NEW_MEME": 12.4,
+   "EARLY_WATCH": 12.4
   },
   "early_rule_text": "EARLY_WATCH (cqs-v3.5.0) = not in a main tier AND (LOW_VOLUME: 24h vol in [0.5M, tier floor) - 2M (3M entry gap included) for coins ESTABLISHED by age, 5M for new/meme; NEW_LISTING: age 3-14d with vol >= 0.5M; VOLUME_SURGE: spot 24h vol >= 5x the 7-day average daily spot volume and vol >= 100k). Same exclusions; spread <= 50 bps; capped at top 120 by volume + all surge coins, hard cap 200. Promoted to ESTABLISHED / NEW_MEME at the next daily rebuild once a main floor is cleared.",
   "security_veto_established_not_enforced": [
@@ -2078,7 +2079,7 @@
    "listing_age_days": null,
    "vol24h_usdt": null,
    "early_reason": null,
-   "size_cap_pct": 12.6,
+   "size_cap_pct": 12.4,
    "chain": "solana",
    "token_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
    "token_symbol": "PQC",
@@ -2113,7 +2114,7 @@
     "bonus": 0.0,
     "micro_trim": false,
     "status": "NEUTRAL_NO_SWAP",
-    "as_of": "2026-12-04T03:47:48Z",
+    "as_of": "2026-12-04T04:13:27Z",
     "why": [
      "STATUS_NEUTRAL_NO_SWAP"
     ],
@@ -2122,22 +2123,22 @@
     ]
    },
    "dex": {
-    "buy_ratio_h6": 0.518,
+    "buy_ratio_h6": 0.505,
     "buy_ratio_h24": 0.546,
-    "liquidity_usd": 76061.0,
+    "liquidity_usd": 77754.0,
     "chain": "solana",
     "pair_url": "https://dexscreener.com/solana/6quucwd9fyrafora8xvmdapqbxckbuiztmkcyd47rwss",
     "match_quality": "ADDRESS",
     "status": "OK",
     "trigger": false,
     "wash_suspect": true,
-    "txns_h6": 4895,
-    "txns_h24": 43893,
-    "volume_h24_usd": 3400540.0,
-    "avg_trade_usd_h24": 77.47,
+    "txns_h6": 4287,
+    "txns_h24": 43788,
+    "volume_h24_usd": 3393818.0,
+    "avg_trade_usd_h24": 77.51,
     "dex": "pumpswap",
     "base_address": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-    "as_of": "2026-12-04T03:47:49Z",
+    "as_of": "2026-12-04T04:12:57Z",
     "factor_id": "S_DEX_BUY_PRESSURE",
     "factor_state": "SHADOW"
    }
@@ -2145,16 +2146,16 @@
  ],
  "smw": {
   "status": "OK",
-  "as_of_utc": "2026-12-04T03:28:20Z",
-  "age_minutes": 19.5,
+  "as_of_utc": "2026-12-04T04:10:29Z",
+  "age_minutes": 8.9,
   "n": 1,
   "weight_state": "SHADOW",
   "rule_version": "SMW-0.2"
  },
  "micro_meta": {
   "rule_version": "CQS-MICRO-0.1",
-  "generated_utc": "2026-12-04T03:47:49Z",
-  "runtime_s": 1.71,
+  "generated_utc": "2026-12-04T04:13:29Z",
+  "runtime_s": 1.84,
   "n": 9,
   "status": "OK",
   "units": "percent (funding 0.005 == raw 0.00005)"
@@ -2286,7 +2287,7 @@
   "factor_id": "S_DEX_BUY_PRESSURE",
   "factor_state": "SHADOW",
   "weight": 0,
-  "generated_utc": "2026-12-04T03:47:49Z",
+  "generated_utc": "2026-12-04T04:12:57Z",
   "runtime_s": 0.16,
   "n": 10,
   "status": "OK",
