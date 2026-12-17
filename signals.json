@@ -1,7 +1,7 @@
 {
  "schema": "cqs-signals-v2",
- "generated_at_utc": "2026-12-17T18:42:29Z",
- "source_run": "sentinel_jobs.py fast",
+ "generated_at_utc": "2026-12-17T18:51:02Z",
+ "source_run": "sentinel_jobs.py track",
  "stale_after_minutes": 90,
  "rule_versions": {
   "repo_tag": "cqs-v3.7.1-4-gffc8754",
@@ -32,7 +32,7 @@
  "market": {
   "status": "OK",
   "as_of_utc": "2026-11-28T07:11:03Z",
-  "age_minutes": 28051.4,
+  "age_minutes": 28060.0,
   "btc_tier": "ROTATION_SELECTIVE",
   "btc_tier_source": "mf_ledger.mf_runs (latest hourly MF run; vcpd-2.0 mtf.tier on closed BTC 1D+4H)",
   "btc_tier_vcpd": "ROTATION_SELECTIVE",
@@ -58,51 +58,51 @@
   "macro_liquidity": {
    "status": "OK",
    "rule_version": "CQS-MACRO-0.1",
-   "as_of_utc": "2026-12-17T17:48:26Z",
-   "age_min": 54.1,
+   "as_of_utc": "2026-12-17T18:51:00Z",
+   "age_min": 0.0,
    "source": "DefiLlama public API",
    "display_only": true,
    "gates": "none (display only)",
    "stablecoins": {
-    "mcap_usd": 283010310320,
-    "chg_7d_pct": 0.182,
-    "chg_30d_pct": -1.431,
+    "mcap_usd": 282864369228,
+    "chg_7d_pct": 0.14,
+    "chg_30d_pct": -1.473,
     "n_assets": 432,
     "method": "Σ circulating[pegType] × price (peggedUSD w/o price = 1.0); 7d/30d from circulatingPrevWeek/PrevMonth at today's prices (missing = 0, i.e. new supply)"
    },
    "chains": {
     "Ethereum": {
-     "tvl_usd": 31911469979,
-     "chg_7d_pct": -3.17
+     "tvl_usd": 31967129776,
+     "chg_7d_pct": -3.002
     },
     "Solana": {
-     "tvl_usd": 4020921074,
-     "chg_7d_pct": -5.532
+     "tvl_usd": 4029629444,
+     "chg_7d_pct": -5.327
     },
     "BSC": {
-     "tvl_usd": 3581185459,
-     "chg_7d_pct": -2.242
+     "tvl_usd": 3589301351,
+     "chg_7d_pct": -2.021
     },
     "Base": {
-     "tvl_usd": 3821950809,
-     "chg_7d_pct": -0.17
+     "tvl_usd": 3826795546,
+     "chg_7d_pct": -0.043
     },
     "Arbitrum": {
-     "tvl_usd": 1051621405,
-     "chg_7d_pct": -2.802
+     "tvl_usd": 1054119609,
+     "chg_7d_pct": -2.571
     },
     "Sui": {
-     "tvl_usd": 342023782,
-     "chg_7d_pct": 4.12
+     "tvl_usd": 345045971,
+     "chg_7d_pct": 5.04
     }
    },
-   "runtime_s": 0.12
+   "runtime_s": 0.54
   }
  },
  "top7": {
   "status": "OK",
   "as_of_utc": "2026-12-05T00:08:27Z",
-  "age_minutes": 18394.0,
+  "age_minutes": 18402.6,
   "bar_close_sast": "2026-12-05 02:00",
   "scope": "FULL_UNIVERSE",
   "source": "out/shadow/latest_shadow.json top7_universe (rank/score/conviction) + ledger.sqlite (core state) + out/snapshot.json (RS)",
@@ -818,7 +818,7 @@
  "top7_legacy": {
   "status": "OK",
   "as_of_utc": "2026-12-17T16:05:27Z",
-  "age_minutes": 157.0,
+  "age_minutes": 165.6,
   "bar_close_sast": "2026-12-17 18:00",
   "source": "out/vcpd/latest2.json (rank/order) + out/shadow/latest_shadow.json (conviction/families/N_eff) + ledger.sqlite (core state) + out/snapshot.json (RS)",
   "items": [
@@ -1164,7 +1164,7 @@
  "mf": {
   "status": "OK",
   "as_of_utc": "2026-11-28T07:11:03Z",
-  "age_minutes": 28051.4,
+  "age_minutes": 28060.0,
   "rule_version": "CQS-MF-0.2",
   "tier": "ROTATION_SELECTIVE",
   "old_gate_shadow": "ON(HARD)",
@@ -1374,7 +1374,7 @@
  "hm": {
   "status": "OK",
   "as_of_utc": "2026-12-04T20:07:49Z",
-  "age_minutes": 18634.7,
+  "age_minutes": 18643.2,
   "rule_version": "CQS-HM-0.1",
   "bar_close_sast": "12-04 22:00",
   "tier": "CRASH_DEFENSIVE",
@@ -1624,7 +1624,7 @@
  "vetoes": {
   "status": "OK",
   "as_of_utc": "2026-11-30T06:08:30Z",
-  "age_minutes": 25234.0,
+  "age_minutes": 25242.5,
   "items": [
    {
     "symbol": "onchain:base:0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
@@ -1711,7 +1711,7 @@
  "universe": {
   "status": "OK",
   "as_of_utc": "2026-12-17T00:13:57Z",
-  "age_minutes": 1108.5,
+  "age_minutes": 1117.1,
   "schema": "cqs-universe-v1",
   "rule_version": "CQS-UNI-1.1",
   "config_hash": "dd9b36285f3c",
@@ -2019,8 +2019,8 @@
  "buy_signals": [],
  "smw": {
   "status": "OK",
-  "as_of_utc": "2026-12-17T18:26:37Z",
-  "age_minutes": 15.9,
+  "as_of_utc": "2026-12-17T18:43:37Z",
+  "age_minutes": 7.4,
   "n": 0,
   "weight_state": "SHADOW",
   "rule_version": "SMW-0.2"
